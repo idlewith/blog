@@ -24,19 +24,19 @@ Auto Switch Input Method: Switch IMCmd
 
 ### windows
 
+download im-select.exe from [here](https://github.com/daipeihust/im-select/raw/master/win/out/x86/im-select.exe)
 
-Auto Switch Input Method: Obtain IMCmd
+
+configuration in vim plugin
+
 
 ```
-/usr/local/bin/im-select.exe
+"vim.autoSwitchInputMethod.enable": true,
+"vim.autoSwitchInputMethod.defaultIM": "1033",
+"vim.autoSwitchInputMethod.obtainIMCmd": "C:\\Git\\cmd\\im-select.exe",
+"vim.autoSwitchInputMethod.switchIMCmd": "C:\\Git\\cmd\\im-select.exe {im}",
 ```
 
-
-Auto Switch Input Method: Switch IMCmd
-
-```
-/usr/local/bin/im-select.exe {im} && /usr/local/bin/im-select.exe 1033
-```
 
 
 ## pycharm
